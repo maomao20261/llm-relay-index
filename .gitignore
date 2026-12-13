@@ -1,0 +1,45 @@
+# === secrets / keys ===
+.env
+.env.*
+*.key
+*.pem
+secrets.yml
+config.local.*
+
+# === 真实配置（含你的域名 / 令牌时别提交）===
+relay.config.json
+tokens.txt
+*.token
+
+# Local captures can include private conversations.
+local/
+*.sse
+*.har
+*.json
+*.jsonl
+!examples/*.json
+!examples/*.sse
+*.zip
+
+# === 临时 / 日志 ===
+*.log
+tmp/
+.cache/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 编辑器 ===
+.vscode/
+.idea/
+*.swp
+*~
+
+# === 依赖 ===
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
